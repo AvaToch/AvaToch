@@ -1,28 +1,26 @@
 <div align="center">
 
-<a href="./README.md"><img src="https://img.shields.io/badge/🇬🇧_English-27272a?style=for-the-badge&labelColor=27272a&color=27272a" alt="🇬🇧 English"></a>
-&nbsp;|&nbsp;
-<a href="./README.ru.md"><img src="https://img.shields.io/badge/🇷🇺_Русский-f4f4f5?style=for-the-badge&labelColor=f4f4f5&color=f4f4f5" alt="🇷🇺 Русский"></a>
+<a href="./README.md"><img src="https://img.shields.io/badge/🇬🇧_English-27272a?style=for-the-badge" alt="🇬🇧 English"></a>
+&nbsp; | &nbsp;
+<a href="./README.ru.md"><img src="https://img.shields.io/badge/🇷🇺_Русский-f4f4f5?style=for-the-badge" alt="🇷🇺 Русский"></a>
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:27272a,100:71717a&height=230&section=header&text=AvaToch&fontSize=76&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Windows%20Systems%20%E2%80%A2%20Automation%20%E2%80%A2%20Native%20Tools&descSize=16&descAlignY=58&descColor=e4e4e7" alt="AvaToch — Windows Systems, Automation and Native Tools">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:27272a,100:71717a&height=240&section=header&text=AvaToch&fontSize=78&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Windows%20Systems%20%E2%80%A2%20Automation%20%E2%80%A2%20Native%20Tools&descSize=17&descAlignY=58&descColor=e4e4e7" alt="AvaToch — Windows Systems • Automation • Native Tools">
 
 <a href="https://github.com/AvaToch">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1400&color=E4E4E7&center=true&vCenter=true&repeat=true&width=600&height=55&lines=Junior+Windows+Systems+Administrator;AI-Assisted+Automation+Builder;Native+Desktop+Tools+Developer" alt="Junior Windows Systems Administrator | AI-Assisted Automation Builder | Native Desktop Tools Developer">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1600&color=E4E4E7&center=true&vCenter=true&repeat=true&width=680&height=55&lines=Junior+Windows+Systems+%26+Automation+Developer;Windows+Diagnostics+%26+Desktop+Tools;AI-Assisted+Engineering+Workflow" alt="Junior Windows Systems & Automation Developer">
 </a>
 
 <br>
 
-<sub>Изучаю системы. Автоматизирую рутину. Создаю полезные инструменты.</sub>
+<sub>Системная диагностика &nbsp; • &nbsp; Интеграция с Windows &nbsp; • &nbsp; Автоматизация</sub>
 
 <br><br>
 
 <a href="https://t.me/avatoch"><img src="https://img.shields.io/badge/Telegram-18181b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 &nbsp;
-<a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-27272a?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-&nbsp;
-<a href="https://github.com/AvaToch"><img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://github.com/AvaToch"><img src="https://img.shields.io/badge/GitHub-27272a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
 
@@ -30,109 +28,115 @@
 
 ## 01 &nbsp; / &nbsp; Обо мне
 
-Привет! Я **AvaToch** — начинающий системный администратор Windows (Junior SysAdmin), который увлекается внутренним устройством операционных систем, автоматизацией и созданием нативных десктопных приложений.
+Привет! Меня зовут **Тимур**, в интернете я известен как **AvaToch**.
 
-Мне интересно разбираться в том, что происходит за привычным интерфейсом Windows: как взаимодействуют службы, каким образом приложения обращаются к компонентам операционной системы, как работают сети и почему за простой на первый взгляд неисправностью иногда скрывается целая цепочка системных процессов.
+Я — **Junior Windows Systems & Automation Developer**, начинающий технический специалист, которому интересно разбираться в том, как устроена операционная система за пределами привычного графического интерфейса.
 
-Моё основное направление — **системное администрирование Windows**, но параллельно я создаю собственные инструменты для решения задач, с которыми сталкиваюсь на практике.
+Лучше всего я учусь через решение реальных задач. Когда сталкиваюсь с незнакомой технологией или проблемой, стараюсь превратить её в конкретную практическую задачу: исследовать поведение системного компонента, собрать диагностические данные, автоматизировать повторяющуюся операцию или создать собственный инструмент.
 
-Для меня администрирование и разработка — не два независимых направления. Понимание устройства системы помогает создавать более полезные утилиты, а работа над этими утилитами даёт повод ещё глубже изучать саму Windows.
+В своих проектах я объединяю несколько направлений разработки под Windows:
 
-### Разработка с помощью ИИ
+- **Системная диагностика** — сетевые подключения, аппаратная телеметрия, мониторинг процессов и производительности приложений.
+- **Системная интеграция** — Win32 API, COM, службы Windows, общая память и межпроцессное взаимодействие.
+- **Обработка аудио** — WASAPI, пользовательские Audio Processing Objects, аудиопотоки и взаимодействие с устройствами.
+- **Автоматизация рабочего стола** — управление окнами, UI Automation, оверлеи и интеграция ИИ-сервисов.
 
-Я активно использую современные ИИ-агенты в процессе разработки: от поиска технического решения и создания первых прототипов до отладки, интеграции компонентов и подготовки сборок.
+Особенно мне интересно, как все эти компоненты взаимодействуют между собой. Графический интерфейс — только одна часть приложения. За ним находятся процессы, потоки, системные вызовы, права доступа, передача данных и внешние зависимости.
 
-Я продолжаю развивать собственные навыки программирования и открыто говорю о том, что использую AI-assisted подход. Для меня важно не просто получить сгенерированный код, а разобраться в задаче, понять архитектуру решения и довести идею до работающего приложения.
-
-ИИ помогает быстрее переходить от идеи к реализации, а работа над реальными проектами позволяет постепенно расширять мои технические знания.
-
-> Я хочу понимать системы, которыми управляю, и создавать инструменты, которых мне самому не хватает.
+Именно в понимании этих взаимосвязей я хочу развиваться дальше.
 
 <br>
 
-## 02 &nbsp; / &nbsp; Мой подход к разработке
+### Разработка с помощью ИИ
+
+Я активно использую ИИ-агентов для исследования незнакомых технологий, создания прототипов, поиска причин ошибок и ускорения разработки.
+
+Моя ответственность в этом процессе — определить техническую задачу, сформулировать требования, установить границы изменений и проверить, соответствует ли реализация ожидаемому поведению.
+
+Если результат меня не устраивает, я стараюсь определить конкретное расхождение между ожидаемым и фактическим поведением программы, а не просто попросить агента переписать всё заново.
+
+Отдельное внимание сейчас уделяю развитию самостоятельной диагностики, пониманию архитектуры и способности проверять критически важные участки реализации без полной зависимости от ИИ.
+
+<br>
 
 <table>
 <tr>
-<td width="8%" align="center"><strong>01</strong></td>
-<td width="25%"><strong>Изучение проблемы</strong></td>
-<td>
-Определяю реальную задачу, изучаю компоненты Windows, журналы событий и документацию, разбираюсь в причинах поведения системы.
+<td width="25%" align="center">
+<strong>01</strong>
+<br><br>
+<strong>Исследование</strong>
+<br><br>
+<sub>Разобраться в проблеме и определить системные ограничения.</sub>
 </td>
-</tr>
-<tr>
-<td align="center"><strong>02</strong></td>
-<td><strong>Проектирование</strong></td>
-<td>
-Определяю необходимый функционал, выбираю подходящие технологии и стараюсь избегать лишней сложности.
+<td width="25%" align="center">
+<strong>02</strong>
+<br><br>
+<strong>Постановка задачи</strong>
+<br><br>
+<sub>Сформулировать требования, ожидаемое поведение и критерии приёмки.</sub>
 </td>
-</tr>
-<tr>
-<td align="center"><strong>03</strong></td>
-<td><strong>Прототип с ИИ</strong></td>
-<td>
-Использую ИИ-агентов для поиска вариантов реализации, создания прототипов и объединения отдельных компонентов приложения.
+<td width="25%" align="center">
+<strong>03</strong>
+<br><br>
+<strong>Реализация</strong>
+<br><br>
+<sub>Использовать ИИ для прототипирования и интеграции компонентов.</sub>
 </td>
-</tr>
-<tr>
-<td align="center"><strong>04</strong></td>
-<td><strong>Доработка</strong></td>
-<td>
-Разбираюсь в реализации, ищу причины ошибок, улучшаю интерфейс и сокращаю количество ненужных зависимостей.
-</td>
-</tr>
-<tr>
-<td align="center"><strong>05</strong></td>
-<td><strong>Сборка</strong></td>
-<td>
-Стремлюсь получить удобное Windows-приложение, по возможности — автономный <code>.exe</code>, если это позволяет архитектура проекта.
+<td width="25%" align="center">
+<strong>04</strong>
+<br><br>
+<strong>Проверка</strong>
+<br><br>
+<sub>Оценить результат, выявить ограничения и доработать решение.</sub>
 </td>
 </tr>
 </table>
 
-<div align="center">
+<br>
+
+> **Если я не знаю, как это сделать — я разберусь и сделаю.**
+>
+> **А затем докажу, что понимаю, как и почему это работает.**
 
 <br>
 
-<code>Проблема</code> &nbsp; → &nbsp;
-<code>Изучение</code> &nbsp; → &nbsp;
-<code>ИИ-прототип</code> &nbsp; → &nbsp;
-<code>Доработка</code> &nbsp; → &nbsp;
-<code>.exe</code>
+## 02 &nbsp; / &nbsp; Технологический стек
 
-</div>
+Технологии, которые я использую в своих проектах и продолжаю изучать через практическую разработку.
 
-<br>
-
-## 03 &nbsp; / &nbsp; Технологический стек
-
-Технологии и инструменты, которые я использую в своих проектах, изучаю и осваиваю на практике.
-
-#### СИСТЕМЫ И АДМИНИСТРИРОВАНИЕ
+#### WINDOWS И СИСТЕМНЫЕ ТЕХНОЛОГИИ
 
 ![Windows Internals](https://img.shields.io/badge/Windows_Internals-18181b?style=for-the-badge&logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-27272a?style=for-the-badge&logo=powershell&logoColor=white)
+![Win32 API](https://img.shields.io/badge/Win32_API-27272a?style=for-the-badge&logo=windows&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-18181b?style=for-the-badge&logo=powershell&logoColor=white)
 
-#### НАТИВНАЯ РАЗРАБОТКА И АВТОМАТИЗАЦИЯ
+#### ПРОГРАММИРОВАНИЕ И НАТИВНАЯ РАЗРАБОТКА
 
 ![Python](https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-27272a?style=for-the-badge&logo=rust&logoColor=white)
 ![Tauri 2](https://img.shields.io/badge/Tauri_2-18181b?style=for-the-badge&logo=tauri&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-27272a?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=white)
+![C++20](https://img.shields.io/badge/C%2B%2B20-27272a?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-#### АУДИО, ДАННЫЕ И МУЛЬТИМЕДИА
+#### ДЕСКТОПНЫЕ ИНТЕРФЕЙСЫ
+
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-27272a?style=for-the-badge&logo=react&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-18181b?style=for-the-badge&logo=qt&logoColor=white)
+
+#### АУДИО, ХРАНЕНИЕ ДАННЫХ И МУЛЬТИМЕДИА
 
 ![WASAPI](https://img.shields.io/badge/WASAPI-18181b?style=for-the-badge&logo=windows&logoColor=white)
-![Windows APO](https://img.shields.io/badge/Windows_APO-27272a?style=for-the-badge&logo=windows&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-18181b?style=for-the-badge&logo=sqlite&logoColor=white)
+![Windows APO](https://img.shields.io/badge/User--Mode_Windows_APO-27272a?style=for-the-badge&logo=windows&logoColor=white)
+![SQLite FTS5](https://img.shields.io/badge/SQLite_FTS5-18181b?style=for-the-badge&logo=sqlite&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-27272a?style=for-the-badge&logo=ffmpeg&logoColor=white)
 
 <br>
 
-## 04 &nbsp; / &nbsp; Основные проекты
+## 03 &nbsp; / &nbsp; Основные проекты
 
-Мои ключевые проекты на пересечении внутреннего устройства Windows, автоматизации и обработки аудио в реальном времени.
+Три проекта, которые лучше всего отражают мои текущие интересы в области системной разработки, диагностики Windows и интеграции прикладного программного обеспечения.
+
+<br>
 
 <table width="100%">
 <tr>
@@ -140,31 +144,75 @@
 
 ### 01 &nbsp; / &nbsp; Voima
 
-**Низкозадержечный саундпад и аудиомикшер для Windows 11**
+**Нативная аудиопанель и саундпад для Windows 11**
 
-Десктопное приложение, объединяющее воспроизведение звуков, обработку микрофона и локальный аудиомониторинг в едином интерфейсе.
-
-В основе проекта — глубокая интеграция с аудиостеком Windows через собственный модуль Audio Processing Object (APO) на C++, серверную часть приложения на Rust и десктопный интерфейс на Tauri 2.
-
-**Основные возможности**
-
-- Саундпад с низкой задержкой и микширование аудио в реальном времени.
-- Собственный C++ APO-модуль для обработки звука в Windows.
-- Нейросетевое шумоподавление на базе RNNoise.
-- Локальный мониторинг звука в наушниках.
-- Игровой HUD-оверлей для быстрой записи аудио.
-- Десктопный интерфейс на базе Tauri 2.
-
-**Моя роль** — автор проекта, проектирование функционала, интеграция аудиокомпонентов и разработка с помощью ИИ.
+<img src="https://img.shields.io/badge/Windows_11-18181b?style=flat-square" alt="Windows 11">
+<img src="https://img.shields.io/badge/Native_Audio-27272a?style=flat-square" alt="Native Audio">
+<img src="https://img.shields.io/badge/System_Integration-18181b?style=flat-square" alt="System Integration">
 
 <br>
 
-<img src="https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/Rust-27272a?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+Voima — десктопное аудиоприложение, объединяющее воспроизведение звуков, запись, взаимодействие с микрофоном, локальный мониторинг и управление звуковой библиотекой.
+
+Проект объединяет Rust-бэкенд, собственный Windows Audio Processing Object (APO) на C++20, десктопное приложение на Tauri 2 и графический интерфейс на React.
+
+Это мой наиболее масштабный проект с точки зрения интеграции нативных компонентов Windows с прикладной логикой приложения.
+
+#### Основные возможности
+
+- Саундпад с одновременным воспроизведением нескольких звуков.
+- Запись аудио и локальный мониторинг в наушниках.
+- Собственный пользовательский Windows Audio Processing Object.
+- Взаимодействие с аудиоподсистемой через WASAPI и COM.
+- Локальная библиотека звуков с полнотекстовым поиском SQLite FTS5.
+- Глобальные горячие клавиши и игровой HUD-оверлей.
+- Обработка медиаданных через FFmpeg.
+- Автоматизированная релизная сборка и отдельный установщик.
+
+#### Архитектура
+
+<table>
+<tr>
+<td width="30%"><strong>Интерфейс</strong></td>
+<td>React 19, TypeScript, CSS, Vite 7</td>
+</tr>
+<tr>
+<td><strong>Бэкенд приложения</strong></td>
+<td>Tauri 2, Rust</td>
+</tr>
+<tr>
+<td><strong>Аудиодвижок</strong></td>
+<td>Rust, C++20, WASAPI, COM</td>
+</tr>
+<tr>
+<td><strong>Системная интеграция</strong></td>
+<td>User-mode Windows APO, Win32 API, Shared Memory</td>
+</tr>
+<tr>
+<td><strong>Хранение данных</strong></td>
+<td>SQLite, FTS5, индексы, SQL-триггеры</td>
+</tr>
+<tr>
+<td><strong>Сборка и установка</strong></td>
+<td>Cargo, CMake, MSVC, PowerShell, .NET-установщик</td>
+</tr>
+</table>
+
+**Инженерный интерес:** обработка аудиобуферов, межпроцессное взаимодействие, конкурентное воспроизведение, разделение ответственности компонентов и автоматизация релизной сборки.
+
+**Техническое уточнение:** собственный APO работает в пользовательском режиме (user mode) в составе архитектуры обработки аудио Windows. Это не драйвер ядра.
+
+**Приоритеты дальнейшей разработки:** обработка ошибок инициализации и передачи управляющих сообщений, а также проверка совместимости с различными аудиоустройствами и конфигурациями Windows.
+
+<br>
+
+<img src="https://img.shields.io/badge/Rust-18181b?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/C%2B%2B20-27272a?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20">
 <img src="https://img.shields.io/badge/Tauri_2-18181b?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2">
-<img src="https://img.shields.io/badge/Windows_APO-27272a?style=flat-square" alt="Windows APO">
-<img src="https://img.shields.io/badge/WASAPI-18181b?style=flat-square" alt="WASAPI">
-<img src="https://img.shields.io/badge/RNNoise-27272a?style=flat-square" alt="RNNoise">
+<img src="https://img.shields.io/badge/React-27272a?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/SQLite_FTS5-27272a?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite FTS5">
+<img src="https://img.shields.io/badge/FFmpeg-18181b?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg">
 
 </td>
 </tr>
@@ -176,32 +224,77 @@
 <tr>
 <td>
 
-### 02 &nbsp; / &nbsp; Cypher HUD
+### 02 &nbsp; / &nbsp; NetPulse
 
-**Умный десктопный помощник поверх всех окон**
+**Системный монитор и инструмент диагностики Windows**
 
-Лёгкий оверлей, который предоставляет быстрый доступ к полезным инструментам прямо поверх текущего приложения, сокращая необходимость постоянно переключаться между окнами.
+<img src="https://img.shields.io/badge/Diagnostics-18181b?style=flat-square" alt="Diagnostics">
+<img src="https://img.shields.io/badge/Networking-27272a?style=flat-square" alt="Networking">
+<img src="https://img.shields.io/badge/Hardware_Telemetry-18181b?style=flat-square" alt="Hardware Telemetry">
 
-Основная идея Cypher HUD — получить информацию с экрана, обработать её и увидеть результат, не прерывая основной рабочий процесс.
+<br>
 
-**Основные возможности**
+NetPulse — приложение для мониторинга Windows, объединяющее сетевую диагностику, аппаратную телеметрию, наблюдение за активными процессами и анализ времени кадров.
 
-- Плавающий оверлей поверх остальных окон.
-- Мгновенный захват области экрана и OCR-распознавание текста.
-- Быстрый перевод текста.
-- Анализ графиков и диаграмм.
-- Проверка безопасности ссылок.
-- Упаковка приложения в Windows-исполняемый файл через PyInstaller.
+Основная задача проекта — собрать данные из различных системных источников и представить их в одном интерфейсе, чтобы упростить исследование проблем с подключением и производительностью.
 
-**Моя роль** — автор проекта, проектирование пользовательских сценариев, интеграция функций и разработка приложения с помощью ИИ.
+Этот проект наиболее близок к моему интересу к системному администрированию и технической диагностике Windows.
+
+#### Основные возможности
+
+- ICMP-запросы через системные API Windows.
+- TCP-проверки доступности и DNS-разрешение.
+- Получение информации о сетевых адаптерах и определение VPN-адаптеров.
+- Аппаратная телеметрия через LibreHardwareMonitor и `nvidia-smi`.
+- Мониторинг активного процесса через psutil.
+- Анализ времени кадров отдельных процессов через PresentMon.
+- Расчёт FPS, 1% Low и 0,1% Low.
+- Нативный Win32-оверлей с прозрачностью и пропуском кликов.
+- Отображение информации без перехвата фокуса активного приложения.
+
+#### Архитектура
+
+<table>
+<tr>
+<td width="30%"><strong>Приложение</strong></td>
+<td>Python, PyWebView, HTML, CSS, JavaScript</td>
+</tr>
+<tr>
+<td><strong>Интеграция с Windows</strong></td>
+<td>Win32 API, IP Helper API, ctypes, pywin32</td>
+</tr>
+<tr>
+<td><strong>Сетевая диагностика</strong></td>
+<td>ICMP, TCP, DNS, сетевые адаптеры</td>
+</tr>
+<tr>
+<td><strong>Аппаратный мониторинг</strong></td>
+<td>psutil, LibreHardwareMonitor, pythonnet, NVIDIA SMI</td>
+</tr>
+<tr>
+<td><strong>Анализ кадров</strong></td>
+<td>PresentMon, перцентили времени кадра, статистика по PID</td>
+</tr>
+<tr>
+<td><strong>Оверлей</strong></td>
+<td>UpdateLayeredWindow, WS_EX_NOACTIVATE, попиксельная прозрачность</td>
+</tr>
+</table>
+
+**Инженерный интерес:** объединение разнородных источников телеметрии, диагностика операционной системы, анализ производительности и обработка недоступности внешних компонентов.
+
+**Особенность измерений:** текущая реализация проверки соединения может переходить от ICMP к TCP. Поэтому итоговый комбинированный показатель отражает доступность узла, а не исключительно потери ICMP-пакетов.
+
+**Приоритеты дальнейшей разработки:** разделение методик сетевых измерений и повышение стабильности сбора аппаратной телеметрии на различных конфигурациях.
 
 <br>
 
 <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/PyInstaller-27272a?style=flat-square" alt="PyInstaller">
-<img src="https://img.shields.io/badge/OCR-18181b?style=flat-square" alt="OCR">
-<img src="https://img.shields.io/badge/Desktop_Overlay-27272a?style=flat-square" alt="Desktop Overlay">
-<img src="https://img.shields.io/badge/Automation-18181b?style=flat-square" alt="Automation">
+<img src="https://img.shields.io/badge/Win32_API-27272a?style=flat-square" alt="Win32 API">
+<img src="https://img.shields.io/badge/ICMP_·_TCP_·_DNS-18181b?style=flat-square" alt="ICMP TCP DNS">
+<img src="https://img.shields.io/badge/PresentMon-27272a?style=flat-square" alt="PresentMon">
+<img src="https://img.shields.io/badge/LibreHardwareMonitor-18181b?style=flat-square" alt="LibreHardwareMonitor">
+<img src="https://img.shields.io/badge/psutil-27272a?style=flat-square" alt="psutil">
 
 </td>
 </tr>
@@ -213,31 +306,77 @@
 <tr>
 <td>
 
-### 03 &nbsp; / &nbsp; VoiceBind
+### 03 &nbsp; / &nbsp; CypherHUD
 
-**Утилита интеграции с аудиостеком Windows**
+**Голосовой ИИ-ассистент и десктопный оверлей для Windows**
 
-Системная утилита для интеграции компонентов обработки звука в аудиостек Windows 11 без необходимости полной перезагрузки операционной системы.
-
-VoiceBind — это также возможность на практике изучать то, как Windows управляет аудиоустройствами, COM-компонентами и объектами обработки аудиосигнала.
-
-**Основные возможности**
-
-- Интеграция с аудиостеком Windows 11.
-- Использование COM-агрегации.
-- Интеграция собственных Audio Processing Objects.
-- Настройка компонентов с помощью PowerShell.
-- Работа без полной перезагрузки системы.
-
-**Моя роль** — автор проекта, изучение аудиоподсистемы Windows, системная интеграция и реализация с помощью ИИ.
+<img src="https://img.shields.io/badge/AI_Integration-18181b?style=flat-square" alt="AI Integration">
+<img src="https://img.shields.io/badge/Voice_Interface-27272a?style=flat-square" alt="Voice Interface">
+<img src="https://img.shields.io/badge/Desktop_Automation-18181b?style=flat-square" alt="Desktop Automation">
 
 <br>
 
-<img src="https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/PowerShell-27272a?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell">
-<img src="https://img.shields.io/badge/COM-18181b?style=flat-square" alt="COM">
-<img src="https://img.shields.io/badge/Windows_APO-27272a?style=flat-square" alt="Windows APO">
-<img src="https://img.shields.io/badge/Windows_11-18181b?style=flat-square" alt="Windows 11">
+CypherHUD — голосовой ассистент для Windows, объединяющий графический HUD, потоковую обработку аудио, локальную голосовую активацию и автоматизацию рабочего стола.
+
+Приложение интегрирует Gemini Live API с локальной обработкой звука и системными API Windows, позволяя совмещать голосовое взаимодействие с выполнением действий в десктопной среде.
+
+Основное направление проекта — интеграция существующих ИИ-сервисов в нативное окружение Windows.
+
+#### Основные возможности
+
+- Двунаправленная потоковая передача аудио.
+- Интеграция Gemini Live API.
+- Локальное распознавание фразы активации через Vosk.
+- Режим Push-to-Talk и графические субтитры.
+- Ресемплинг и буферизация PCM-аудио.
+- Асинхронные сетевые сессии.
+- Управление окнами и взаимодействие с приложениями.
+- Автоматизация рабочего стола через Win32 API и Windows UI Automation.
+- Захват экрана и мультимодальное взаимодействие.
+
+#### Архитектура
+
+<table>
+<tr>
+<td width="30%"><strong>Интерфейс</strong></td>
+<td>Python, PySide6, Qt</td>
+</tr>
+<tr>
+<td><strong>Интеграция ИИ</strong></td>
+<td>Google GenAI SDK, Gemini Live API</td>
+</tr>
+<tr>
+<td><strong>Асинхронная обработка</strong></td>
+<td>asyncio, WebSockets, threading, ограниченные очереди</td>
+</tr>
+<tr>
+<td><strong>Обработка аудио</strong></td>
+<td>Vosk, sounddevice, NumPy, PCM</td>
+</tr>
+<tr>
+<td><strong>Автоматизация Windows</strong></td>
+<td>Win32 API, ctypes, UI Automation, pycaw</td>
+</tr>
+<tr>
+<td><strong>Работа с экраном</strong></td>
+<td>MSS, Pillow</td>
+</tr>
+</table>
+
+**Инженерный интерес:** согласование работы асинхронных сетевых сессий, аудиопотоков, графического интерфейса и механизмов автоматизации Windows в рамках одного приложения.
+
+**Техническое уточнение:** голосовая активация выполняется локально через Vosk, а для диалогового взаимодействия с ИИ используется внешний Gemini Live API.
+
+**Приоритеты дальнейшей разработки:** защищённое хранение конфигурации, соответствие установщика актуальной сборке и повышение надёжности взаимодействия со сторонними приложениями.
+
+<br>
+
+<img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/PySide6-27272a?style=flat-square&logo=qt&logoColor=white" alt="PySide6">
+<img src="https://img.shields.io/badge/asyncio-18181b?style=flat-square" alt="asyncio">
+<img src="https://img.shields.io/badge/Gemini_Live_API-27272a?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini Live API">
+<img src="https://img.shields.io/badge/Vosk-18181b?style=flat-square" alt="Vosk">
+<img src="https://img.shields.io/badge/UI_Automation-27272a?style=flat-square" alt="UI Automation">
 
 </td>
 </tr>
@@ -245,34 +384,39 @@ VoiceBind — это также возможность на практике и�
 
 <br>
 
-## 05 &nbsp; / &nbsp; Что я изучаю сейчас
+## 04 &nbsp; / &nbsp; Текущий фокус развития
 
-Я развиваю свои навыки через собственные проекты, техническую документацию и практические задачи системного администрирования.
+Мой следующий этап — углубление знаний о системах, с которыми взаимодействуют мои приложения.
 
-| Направление | Текущий фокус |
-| :--- | :--- |
-| **Windows Internals** | Процессы, потоки, службы, реестр, права доступа и архитектура ОС. |
-| **Системное администрирование** | Настройка Windows, диагностика неисправностей, журналы событий и управление службами. |
-| **Компьютерные сети** | TCP/IP, DNS, DHCP, основы маршрутизации и диагностика сетей. |
-| **PowerShell** | Административные скрипты, переиспользуемые функции и автоматизация рутинных задач. |
-| **Нативная разработка** | Rust, C++, Windows API и архитектура десктопных приложений. |
-| **Аудиотехнологии** | WASAPI, архитектура APO, конечные аудиоустройства и обработка звука в реальном времени. |
-| **Работа с ИИ** | Декомпозиция задач, проверка кода, отладка и понимание сгенерированных решений. |
+Я хочу перейти от способности добиться работающего результата к способности понимать, почему он работает, как обнаружить причину отказа и как безопасно восстановить работоспособность системы.
 
-<br>
-
-### Мои цели
-
-- Стать уверенным системным администратором Windows.
-- Углубить знания операционных систем и компьютерных сетей.
-- Научиться более самостоятельно читать, писать и отлаживать код.
-- Создавать надёжные инструменты автоматизации для повседневного администрирования.
-- Разрабатывать лёгкие десктопные приложения с продуманным интерфейсом.
-- Использовать ИИ как ускоритель работы, продолжая развивать собственное техническое мышление.
+| Приоритет | Направление | Что изучаю |
+| :---: | :--- | :--- |
+| `01` | **Фундамент Windows** | Процессы, службы, реестр Windows, разрешения NTFS, журналы событий, учётные записи и управление доступом. |
+| `02` | **Компьютерные сети** | TCP/IP, DNS, DHCP, маршрутизация, VPN и интерпретация результатов сетевой диагностики. |
+| `03` | **Active Directory и Windows Server** | Архитектура домена, контроллеры домена, организационные подразделения, групповые политики, пользователи, группы и доменный DNS. |
+| `04` | **PowerShell-автоматизация** | Сбор системной информации, диагностика служб, анализ журналов событий, сетевые проверки, формирование отчётов и обработка ошибок. |
+| `05` | **Надёжность и тестирование** | Сценарии отказов, воспроизводимые тесты, логирование, недоступность зависимостей, восстановление конфигурации и самостоятельная отладка. |
 
 <br>
 
-## 06 &nbsp; / &nbsp; Статистика GitHub
+### Вопросы, которые я учусь задавать при разработке
+
+- Что именно этот компонент изменяет в системе?
+- Какие права необходимы для выполнения операции?
+- Как данные передаются между компонентами?
+- Что произойдёт при недоступности внешней зависимости?
+- Как отличить успешное выполнение операции от незамеченной ошибки?
+- Каким образом можно восстановить исходное состояние?
+- Смогу ли я объяснить и изменить эту реализацию без помощи ИИ?
+
+<br>
+
+> Моя цель — не просто создавать всё более сложные приложения, а научиться глубже понимать, диагностировать и сопровождать системы, с которыми я уже работаю.
+
+<br>
+
+## 05 &nbsp; / &nbsp; Статистика GitHub
 
 <div align="center">
 
@@ -281,22 +425,22 @@ VoiceBind — это также возможность на практике и�
 </a>
 &nbsp;
 <a href="https://github.com/AvaToch?tab=repositories">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvaToch&layout=compact&langs_count=6&hide_border=false&border_radius=12&bg_color=0d1117&title_color=ffffff&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&hide_progress=true&locale=ru" alt="Наиболее используемые языки">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvaToch&layout=compact&langs_count=8&hide_progress=true&hide_border=false&border_radius=12&bg_color=0d1117&title_color=ffffff&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&locale=ru" alt="Наиболее используемые языки">
 </a>
 
 <br><br>
 
-<sub>Статистика языков отражает содержимое репозиториев, а не уровень владения технологиями.</sub>
+<sub>Статистика языков отражает содержимое репозиториев, а не уровень владения каждой технологией.</sub>
 
 </div>
 
 <br>
 
-## 07 &nbsp; / &nbsp; Связаться со мной
+## 06 &nbsp; / &nbsp; Контакты
 
-Всегда рад обсудить администрирование Windows, десктопные утилиты, автоматизацию, обработку аудио в реальном времени и практическое применение искусственного интеллекта.
+Мне интересно общение на темы внутреннего устройства Windows, системной диагностики, PowerShell-автоматизации, нативных десктопных приложений и практического применения ИИ.
 
-Если у тебя есть интересная идея, предложение по улучшению одного из моих проектов или желание обменяться опытом — буду рад общению.
+Всегда открыт к техническим обсуждениям и конструктивной обратной связи по моим проектам.
 
 <div align="center">
 
@@ -304,7 +448,7 @@ VoiceBind — это также возможность на практике и�
 
 <a href="https://t.me/avatoch"><img src="https://img.shields.io/badge/Telegram-@avatoch-27272a?style=for-the-badge&logo=telegram&logoColor=white&labelColor=18181b" alt="Telegram @avatoch"></a>
 &nbsp;
-<a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-Написать-27272a?style=for-the-badge&logo=discord&logoColor=white&labelColor=18181b" alt="Написать в Discord"></a>
+<a href="https://github.com/AvaToch"><img src="https://img.shields.io/badge/GitHub-AvaToch-27272a?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="GitHub AvaToch"></a>
 
 <br><br>
 
@@ -312,12 +456,12 @@ VoiceBind — это также возможность на практике и�
 
 <br>
 
-**Понимать систему. Улучшать процессы. Создавать полезные инструменты.**
+**Понимать систему. Проверять результат. Знать, как восстановить работоспособность.**
 
 <sub>AvaToch &nbsp; / &nbsp; Windows Systems & Automation</sub>
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:27272a,100:71717a&height=110&section=footer" alt="">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:27272a,100:71717a&height=120&section=footer" alt="">
 
 </div>
