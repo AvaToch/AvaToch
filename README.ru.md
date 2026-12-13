@@ -159,6 +159,8 @@ PowerShell-скрипты, утилиты на Python, Windows UI Automation, а
 
 # Voima
 
+<a href="https://github.com/AvaToch/Voima"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/Voima/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
+
 **Нативная аудиопанель и саундпад для Windows 11**
 
 <img src="https://img.shields.io/badge/Windows_11-27272a?style=flat-square" alt="Windows 11">
@@ -257,6 +259,8 @@ Voima - десктопное приложение для Windows, объедин
 
 # NetPulse
 
+<a href="https://github.com/AvaToch/NetPulse"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/NetPulse/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
+
 **Системный монитор и инструмент диагностики Windows**
 
 <img src="https://img.shields.io/badge/Network_Diagnostics-27272a?style=flat-square" alt="Network Diagnostics">
@@ -351,6 +355,8 @@ NetPulse объединяет сетевую диагностику, аппар�
 
 # CypherHUD
 
+<a href="https://github.com/AvaToch/CypherHUD"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/CypherHUD/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
+
 **Голосовой ИИ-ассистент и десктопный оверлей для Windows**
 
 <img src="https://img.shields.io/badge/Voice_Interface-27272a?style=flat-square" alt="Voice Interface">
@@ -430,6 +436,26 @@ CypherHUD - голосовой ассистент для Windows, объедин
 <img src="https://img.shields.io/badge/PySide6-27272a?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6">
 <img src="https://img.shields.io/badge/Gemini_Live-121215?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini Live">
 <img src="https://img.shields.io/badge/Vosk-27272a?style=for-the-badge" alt="Vosk">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%">
+<tr>
+<td>
+
+<sub>04 &nbsp; / &nbsp; АВТОМАТИЗАЦИЯ ВВОДА</sub>
+
+# AutoTyper
+
+<a href="https://github.com/AvaToch/AutoTyper"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/AutoTyper/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
+
+**Отправляйте подготовленный текст построчно в выбранное окно Windows.**
+
+Контроллер Python связывает редактор WebView2 с буфером Win32 и вводом Unicode. При ошибке записи в буфер программа отменяет вставку до отправки Ctrl+V.
 
 </td>
 </tr>

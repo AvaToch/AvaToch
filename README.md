@@ -157,6 +157,8 @@ Three applications that represent my current interests in native Windows develop
 
 # Voima
 
+<a href="https://github.com/AvaToch/Voima"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/Voima/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
+
 **Native Audio Panel & Soundpad for Windows 11**
 
 <img src="https://img.shields.io/badge/Windows_11-27272a?style=flat-square" alt="Windows 11">
@@ -255,6 +257,8 @@ Current improvement areas:
 
 # NetPulse
 
+<a href="https://github.com/AvaToch/NetPulse"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/NetPulse/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
+
 **Windows System Monitor & Diagnostic Toolkit**
 
 <img src="https://img.shields.io/badge/Network_Diagnostics-27272a?style=flat-square" alt="Network Diagnostics">
@@ -349,6 +353,8 @@ Current improvement areas:
 
 # CypherHUD
 
+<a href="https://github.com/AvaToch/CypherHUD"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/CypherHUD/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
+
 **Voice AI Assistant & Desktop Overlay for Windows**
 
 <img src="https://img.shields.io/badge/Voice_Interface-27272a?style=flat-square" alt="Voice Interface">
@@ -428,6 +434,26 @@ Current improvement areas:
 <img src="https://img.shields.io/badge/PySide6-27272a?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6">
 <img src="https://img.shields.io/badge/Gemini_Live-121215?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini Live">
 <img src="https://img.shields.io/badge/Vosk-27272a?style=for-the-badge" alt="Vosk">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%">
+<tr>
+<td>
+
+<sub>04 &nbsp; / &nbsp; INPUT AUTOMATION</sub>
+
+# AutoTyper
+
+<a href="https://github.com/AvaToch/AutoTyper"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/AutoTyper/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
+
+**Send prepared text to a selected Windows window one line at a time.**
+
+A Python controller connects a WebView2 editor to Win32 clipboard and Unicode input. If writing the clipboard fails, the current paste is cancelled before Ctrl+V.
 
 </td>
 </tr>
