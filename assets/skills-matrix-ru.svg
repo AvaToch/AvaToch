@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="540" viewBox="0 0 900 540"
+     role="img" aria-labelledby="title description">
+
+  <title id="title">Умения и инженерный стек</title>
+  <desc id="description">Четыре направления: системное администрирование, автоматизация, нативная разработка и сборка приложений.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#121215"/>
+    </linearGradient>
+
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c1c20"/>
+      <stop offset="100%" stop-color="#121215"/>
+    </linearGradient>
+
+    <linearGradient id="line">
+      <stop offset="0%" stop-color="#52525b"/>
+      <stop offset="60%" stop-color="#a1a1aa"/>
+      <stop offset="100%" stop-color="#f4f4f5"/>
+    </linearGradient>
+
+    <linearGradient id="outline" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#52525b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none"
+            stroke="#71717a" stroke-opacity="0.055"/>
+    </pattern>
+
+    <style>
+      .sans {
+        font-family: Inter, 'Segoe UI', Arial, sans-serif;
+      }
+
+      .heading {
+        font-family: Inter, 'Segoe UI', Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 650;
+        fill: #f4f4f5;
+      }
+
+      .body {
+        font-family: Inter, 'Segoe UI', Arial, sans-serif;
+        font-size: 14px;
+        fill: #d4d4d8;
+      }
+
+      .label {
+        font-family: 'JetBrains Mono', Consolas, monospace;
+        font-size: 10px;
+        letter-spacing: 1.1px;
+        fill: #a1a1aa;
+      }
+
+      .icon {
+        fill: none;
+        stroke: #e4e4e7;
+        stroke-width: 1.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .edge {
+        fill: none;
+        stroke: #a1a1aa;
+        stroke-width: 1;
+        opacity: 0.1;
+        animation: glow 6s ease-in-out infinite;
+      }
+
+      .bar {
+        fill: none;
+        stroke: url(#line);
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-dasharray: 366;
+        stroke-dashoffset: 366;
+        animation: reveal 2.2s ease-out forwards;
+      }
+
+      .runner {
+        fill: none;
+        stroke: #ffffff;
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-dasharray: 22 344;
+        opacity: 0.55;
+        animation: travel 5.5s linear infinite;
+      }
+
+      .d1 { animation-delay: 0.15s; }
+      .d2 { animation-delay: 0.45s; }
+      .d3 { animation-delay: 0.75s; }
+      .d4 { animation-delay: 1.05s; }
+
+      .g2 { animation-delay: -1.5s; }
+      .g3 { animation-delay: -3s; }
+      .g4 { animation-delay: -4.5s; }
+
+      @keyframes reveal {
+        to { stroke-dashoffset: 0; }
+      }
+
+      @keyframes glow {
+        0%, 100% { opacity: 0.06; }
+        50% { opacity: 0.45; }
+      }
+
+      @keyframes travel {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: -366; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .bar { stroke-dashoffset: 0; }
+        .runner { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="538" rx="22"
+        fill="url(#background)" stroke="url(#outline)" stroke-width="1.4"/>
+
+  <rect x="2" y="2" width="896" height="536" rx="21" fill="url(#grid)"/>
+
+  <!-- Заголовок -->
+
+  <text x="30" y="34" class="label">02 / ENGINEERING MATRIX</text>
+
+  <text x="29" y="66" class="sans" font-size="26"
+        font-weight="700" fill="#f4f4f5">
+    Умения и инженерный стек
+  </text>
+
+  <text x="870" y="62" text-anchor="end" class="label">
+    04 НАПРАВЛЕНИЯ
+  </text>
+
+  <path d="M30 83H870" stroke="#27272a"/>
+
+  <!-- 01. Системное администрирование -->
+
+  <g transform="translate(30 100)">
+    <rect width="410" height="193" rx="15"
+          fill="url(#panel)" stroke="#3f3f46"/>
+
+    <rect width="410" height="193" rx="15" class="edge"/>
+
+    <rect x="20" y="18" width="34" height="34" rx="9"
+          fill="#27272a" stroke="#52525b"/>
+
+    <g class="icon" transform="translate(25 23)">
+      <rect x="8" y="1" width="8" height="6" rx="1"/>
+      <rect x="1" y="17" width="8" height="6" rx="1"/>
+      <rect x="15" y="17" width="8" height="6" rx="1"/>
+      <path d="M12 7V12M5 17V12H19V17"/>
+    </g>
+
+    <text x="67" y="29" class="label">01 / ПРОФИЛЬНАЯ БАЗА</text>
+    <text x="67" y="48" class="heading" style="font-size:15px">
+      Сетевое и системное администрирование
+    </text>
+
+    <text x="22" y="80" class="body">Модель OSI, TCP/IP, основы компьютерных сетей</text>
+    <text x="22" y="101" class="body">Диагностика ICMP, TCP и DNS</text>
+    <text x="22" y="122" class="body">VPN-адаптеры, службы Windows, реестр</text>
+    <text x="22" y="143" class="body">Права доступа NTFS и журналы событий</text>
+
+    <path d="M22 171H388" stroke="#3f3f46" stroke-width="3"/>
+    <path d="M22 171H388" class="bar d1"/>
+    <path d="M22 171H388" class="runner"/>
+  </g>
+
+  <!-- 02. Автоматизация -->
+
+  <g transform="translate(460 100)">
+    <rect width="410" height="193" rx="15"
+          fill="url(#panel)" stroke="#3f3f46"/>
+
+    <rect width="410" height="193" rx="15" class="edge g2"/>
+
+    <rect x="20" y="18" width="34" height="34" rx="9"
+          fill="#27272a" stroke="#52525b"/>
+
+    <g class="icon" transform="translate(25 23)">
+      <rect x="1" y="3" width="22" height="18" rx="3"/>
+      <path d="M5 8L10 12L5 16M13 16H19"/>
+    </g>
+
+    <text x="67" y="29" class="label">02 / АВТОМАТИЗАЦИЯ</text>
+    <text x="67" y="48" class="heading">Скриптинг и автоматизация</text>
+
+    <text x="22" y="80" class="body">PowerShell: инвентаризация, проверка служб</text>
+    <text x="22" y="101" class="body">Диагностические скрипты и логирование</text>
+    <text x="22" y="122" class="body">Python: asyncio, фоновые задачи, события</text>
+    <text x="22" y="143" class="body">Windows UI Automation и Win32 API</text>
+
+    <path d="M22 171H388" stroke="#3f3f46" stroke-width="3"/>
+    <path d="M22 171H388" class="bar d2"/>
+    <path d="M22 171H388" class="runner g2"/>
+  </g>
+
+  <!-- 03. Нативная разработка -->
+
+  <g transform="translate(30 311)">
+    <rect width="410" height="193" rx="15"
+          fill="url(#panel)" stroke="#3f3f46"/>
+
+    <rect width="410" height="193" rx="15" class="edge g3"/>
+
+    <rect x="20" y="18" width="34" height="34" rx="9"
+          fill="#27272a" stroke="#52525b"/>
+
+    <g class="icon" transform="translate(25 23)">
+      <path d="M8 5L1 12L8 19M16 5L23 12L16 19M14 2L10 22"/>
+    </g>
+
+    <text x="67" y="29" class="label">03 / РАЗРАБОТКА</text>
+    <text x="67" y="48" class="heading">Нативная разработка под Windows</text>
+
+    <text x="22" y="80" class="body">C++20: user-mode Windows APO, WASAPI</text>
+    <text x="22" y="101" class="body">COM, Shared Memory, интеграция аудио</text>
+    <text x="22" y="122" class="body">Rust, Tauri 2, TypeScript и React</text>
+    <text x="22" y="143" class="body">SQLite, полнотекстовый поиск FTS5, FFmpeg</text>
+
+    <path d="M22 171H388" stroke="#3f3f46" stroke-width="3"/>
+    <path d="M22 171H388" class="bar d3"/>
+    <path d="M22 171H388" class="runner g3"/>
+  </g>
+
+  <!-- 04. Сборка и ИИ -->
+
+  <g transform="translate(460 311)">
+    <rect width="410" height="193" rx="15"
+          fill="url(#panel)" stroke="#3f3f46"/>
+
+    <rect width="410" height="193" rx="15" class="edge g4"/>
+
+    <rect x="20" y="18" width="34" height="34" rx="9"
+          fill="#27272a" stroke="#52525b"/>
+
+    <g class="icon" transform="translate(25 23)">
+      <path d="M12 1L22 6V18L12 23L2 18V6Z"/>
+      <path d="M2 6L12 12L22 6M12 12V23M7 3.5L17 9"/>
+    </g>
+
+    <text x="67" y="29" class="label">04 / СБОРКА И РЕЛИЗЫ</text>
+    <text x="67" y="48" class="heading">Сборка и AI-assisted workflow</text>
+
+    <text x="22" y="80" class="body">Постановка ТЗ и декомпозиция задач</text>
+    <text x="22" y="101" class="body">Работа с ИИ-агентами и проверка результата</text>
+    <text x="22" y="122" class="body">Cargo, CMake, PyInstaller, .NET-установщики</text>
+    <text x="22" y="143" class="body">Упаковка автономных .exe и проверка SHA-256</text>
+
+    <path d="M22 171H388" stroke="#3f3f46" stroke-width="3"/>
+    <path d="M22 171H388" class="bar d4"/>
+    <path d="M22 171H388" class="runner g4"/>
+  </g>
+
+  <text x="450" y="526" text-anchor="middle" class="label"
+        style="font-size:9px;letter-spacing:0.5px">
+    НАПРАВЛЕНИЯ ОБУЧЕНИЯ И ТЕХНОЛОГИИ ПРОЕКТОВ / БЕЗ СУБЪЕКТИВНЫХ ОЦЕНОК УРОВНЯ
+  </text>
+</svg>
