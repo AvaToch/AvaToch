@@ -145,7 +145,7 @@ I'm still developing my ability to diagnose and modify complex components indepe
 
 ## 03 &nbsp; / &nbsp; Featured Projects
 
-Three applications that represent my current interests in native Windows development, system diagnostics, and automation.
+Four applications that reflect my work in Windows audio, system diagnostics, voice interaction, and input automation.
 
 <br>
 
@@ -314,7 +314,7 @@ The project connects directly with my studies in network and system administrati
 
 **Engineering focus:** combining different telemetry sources, interpreting diagnostic measurements, and handling unavailable hardware monitoring components.
 
-**Measurement distinction:** the current ICMP/TCP fallback measures combined host reachability. It should not be interpreted as a pure ICMP packet-loss measurement.
+**Measurement distinction:** NetPulse reports ICMP latency and unanswered probes separately from TCP reachability. A successful TCP connection does not remove an unanswered probe from the ICMP statistics.
 
 <details>
 <summary><strong>Engineering notes and improvement priorities</strong></summary>
@@ -325,7 +325,6 @@ The monitoring application combines native Windows API calls, external telemetry
 
 Current improvement areas:
 
-- Separate ICMP measurements from TCP connectivity results.
 - Improve consistency across different hardware configurations.
 - Make unavailable telemetry sources easier to identify.
 - Improve the interpretation and presentation of diagnostic data.
@@ -410,7 +409,7 @@ The application integrates Gemini Live API with local audio processing and Windo
 
 **Engineering focus:** coordinating asynchronous network sessions, real-time audio streams, graphical interfaces, and Windows automation.
 
-**Technical distinction:** voice activation runs locally through Vosk. Conversational AI functionality uses the external Gemini Live API.
+**Technical distinction:** voice activation runs locally through Vosk. Conversational AI functionality uses the external Gemini Live API. The release documentation states that Windows DPAPI protects the saved Gemini API key and proxy settings.
 
 <details>
 <summary><strong>Engineering notes and improvement priorities</strong></summary>
@@ -421,7 +420,6 @@ The application separates the network session from the graphical interface and c
 
 Current improvement areas:
 
-- Protected storage for sensitive application settings.
 - Consistency between source code, executable builds, and installers.
 - More predictable behavior when external applications change state.
 - Improved recovery after audio device or network interruptions.
