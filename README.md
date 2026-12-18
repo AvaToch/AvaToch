@@ -31,7 +31,7 @@
 &nbsp; / &nbsp;
 <a href="#focus">Learning</a>
 &nbsp; / &nbsp;
-<a href="#statistics">Statistics</a>
+<a href="#contact">Contact</a>
 </sub>
 
 </div>
@@ -117,7 +117,7 @@ I'm still developing my ability to diagnose and modify complex components indepe
 
 <a id="stack"></a>
 
-<img src="./assets/skills-matrix.svg" width="100%" alt="Skills and Engineering Stack: Network and System Administration, PowerShell, Python, Win32 API, C++20, WASAPI, Windows APO, Rust, Tauri 2, TypeScript, React, SQLite FTS5, FFmpeg and AI-assisted workflows">
+<img src="./assets/skills-matrix.svg" width="100%" alt="Skills and Engineering Stack: Network and System Administration, PowerShell, Python, Win32 API, C++20, WASAPI, Windows APO, Rust, Tauri 2, TypeScript, React, SQLite FTS5, FFmpeg, C#, WPF and AI-assisted workflows">
 
 <br><br>
 
@@ -136,6 +136,8 @@ I'm still developing my ability to diagnose and modify complex components indepe
 <img src="https://img.shields.io/badge/SQLite-27272a?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 <img src="https://img.shields.io/badge/FFmpeg-121215?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg">
 <img src="https://img.shields.io/badge/CMake-27272a?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
+<img src="https://img.shields.io/badge/C%23-121215?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+<img src="https://img.shields.io/badge/WPF-27272a?style=for-the-badge&logo=dotnet&logoColor=white" alt="WPF">
 
 </div>
 
@@ -145,7 +147,7 @@ I'm still developing my ability to diagnose and modify complex components indepe
 
 ## 03 &nbsp; / &nbsp; Featured Projects
 
-Five applications that reflect my work in Windows audio, screen capture, system diagnostics, voice interaction, and input automation.
+Five applications that reflect my work in Windows audio, system diagnostics, screen capture, voice interaction, and input automation.
 
 <br>
 
@@ -348,7 +350,82 @@ Current improvement areas:
 <tr>
 <td>
 
-<sub>03 &nbsp; / &nbsp; AI INTEGRATION & DESKTOP AUTOMATION</sub>
+<sub>03 &nbsp; / &nbsp; SCREEN CAPTURE</sub>
+
+# ToCut
+
+<a href="https://github.com/AvaToch/ToCut"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/ToCut/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
+
+**Instant Replay, Screen Recording & Screenshots for Windows 11**
+
+<img src="https://img.shields.io/badge/NVIDIA_NVENC-27272a?style=flat-square" alt="NVIDIA NVENC">
+<img src="https://img.shields.io/badge/Instant_Replay-121215?style=flat-square" alt="Instant Replay">
+<img src="https://img.shields.io/badge/WPF_Overlay-27272a?style=flat-square" alt="WPF Overlay">
+
+<br>
+
+Save a play after it happens, then review the clip without leaving the overlay.
+
+### Key capabilities
+
+- Keep the last 30 seconds by default in a rolling replay buffer.
+- Record full sessions and take PNG screenshots.
+- Encode H.264, HEVC or AV1 with NVIDIA NVENC.
+- Capture system audio and microphone input through WASAPI.
+- Sort clips by the application that was active longest during each clip.
+- Browse the gallery and seek along the timeline in a floating overlay.
+- Reassign global hotkeys for the overlay, recording, replay and screenshots.
+- Verify the portable ZIP with SHA-256.
+
+### Architecture
+
+<table>
+<tr>
+<td width="28%"><strong>Interface</strong></td>
+<td>C#, WPF, .NET 10</td>
+</tr>
+<tr>
+<td><strong>Capture</strong></td>
+<td>FFmpeg, NVIDIA NVENC</td>
+</tr>
+<tr>
+<td><strong>Audio</strong></td>
+<td>WASAPI, NAudio</td>
+</tr>
+<tr>
+<td><strong>Windows</strong></td>
+<td>Win32 API, global hotkeys, foreground window tracking</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>On-disk segment buffer, per-application folders</td>
+</tr>
+<tr>
+<td><strong>Delivery</strong></td>
+<td>.NET SDK, PowerShell build script, portable ZIP, SHA-256</td>
+</tr>
+</table>
+
+**Technical note:** The buffer stores short segments on disk. FFmpeg joins them when you save a clip, so the entire interval never has to fit in RAM.
+
+<br>
+
+<img src="https://img.shields.io/badge/C%23-121215?style=for-the-badge" alt="C#">
+<img src="https://img.shields.io/badge/WPF-27272a?style=for-the-badge" alt="WPF">
+<img src="https://img.shields.io/badge/FFmpeg-121215?style=for-the-badge" alt="FFmpeg">
+<img src="https://img.shields.io/badge/NVENC-27272a?style=for-the-badge" alt="NVENC">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%">
+<tr>
+<td>
+
+<sub>04 &nbsp; / &nbsp; AI INTEGRATION & DESKTOP AUTOMATION</sub>
 
 # CypherHUD
 
@@ -443,35 +520,67 @@ Current improvement areas:
 <tr>
 <td>
 
-<sub>04 &nbsp; / &nbsp; INPUT AUTOMATION</sub>
+<sub>05 &nbsp; / &nbsp; INPUT AUTOMATION</sub>
 
 # AutoTyper
 
 <a href="https://github.com/AvaToch/AutoTyper"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/AutoTyper/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
 
-**Send prepared text to a selected Windows window one line at a time.**
+**Line-by-Line Text Automation for Windows**
 
-A Python controller connects a WebView2 editor to Win32 clipboard and Unicode input. If writing the clipboard fails, the current paste is cancelled before Ctrl+V.
-
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Win32_Input-27272a?style=flat-square" alt="Win32 Input">
+<img src="https://img.shields.io/badge/Unicode-121215?style=flat-square" alt="Unicode">
+<img src="https://img.shields.io/badge/WebView2-27272a?style=flat-square" alt="WebView2">
 
 <br>
 
-<table width="100%">
+Prepare a sequence of lines and control when each one reaches the selected window.
+
+### Key capabilities
+
+- Select the target window and send prepared text one line at a time.
+- Use Paste for the Win32 clipboard or Type for character-by-character Unicode input.
+- Set a countdown and delays between lines and characters.
+- Repeat the sequence and optionally press Enter after each line.
+- Start, stop or interrupt input with hotkeys.
+- Run the portable EXE without installation.
+
+### Architecture
+
+<table>
 <tr>
-<td>
+<td width="28%"><strong>Interface</strong></td>
+<td>WebView2, HTML, CSS, JavaScript</td>
+</tr>
+<tr>
+<td><strong>Application</strong></td>
+<td>Python</td>
+</tr>
+<tr>
+<td><strong>Input</strong></td>
+<td>Win32 API, Unicode keyboard input</td>
+</tr>
+<tr>
+<td><strong>Clipboard</strong></td>
+<td>Win32 Clipboard</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>JSON in <code>%APPDATA%\AutoTyper</code></td>
+</tr>
+<tr>
+<td><strong>Delivery</strong></td>
+<td>Portable EXE, SHA-256</td>
+</tr>
+</table>
 
-<sub>05 &nbsp; / &nbsp; SCREEN CAPTURE</sub>
+**Technical note:** If writing to the clipboard fails, AutoTyper cancels the paste before sending Ctrl+V to prevent inserting stale clipboard content.
 
-# ToCut
+<br>
 
-<a href="https://github.com/AvaToch/ToCut"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/ToCut/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
-
-**Save instant replays, record gameplay and take screenshots on Windows 11.**
-
-ToCut encodes video with NVIDIA NVENC and files each clip under the app that was active the longest. Review the recording and locate the file from a C# and WPF overlay.
+<img src="https://img.shields.io/badge/Python-121215?style=for-the-badge" alt="Python">
+<img src="https://img.shields.io/badge/WebView2-27272a?style=for-the-badge" alt="WebView2">
+<img src="https://img.shields.io/badge/Win32_API-121215?style=for-the-badge" alt="Win32 API">
 
 </td>
 </tr>
@@ -508,29 +617,9 @@ I want to become more independent in technical diagnostics, software verificatio
 
 <br>
 
-<a id="statistics"></a>
+<a id="contact"></a>
 
-## 05 &nbsp; / &nbsp; GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/AvaToch">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AvaToch&show_icons=true&hide_border=false&border_radius=14&bg_color=0d1117&title_color=ffffff&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&ring_color=71717a&include_all_commits=true&rank_icon=github&custom_title=GitHub%20Overview" alt="AvaToch GitHub statistics">
-</a>
-&nbsp;
-<a href="https://github.com/AvaToch?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvaToch&layout=compact&langs_count=8&hide_progress=true&hide_border=false&border_radius=14&bg_color=0d1117&title_color=ffffff&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&custom_title=Language%20Distribution" alt="Repository language distribution">
-</a>
-
-<br><br>
-
-<sub>Language statistics reflect repository contents, not individual proficiency levels.</sub>
-
-</div>
-
-<br>
-
-## 06 &nbsp; / &nbsp; Contact
+## 05 &nbsp; / &nbsp; Contact
 
 I'm open to technical discussions about Windows systems, networking, automation, desktop development, and practical AI integration.
 

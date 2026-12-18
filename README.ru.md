@@ -31,7 +31,7 @@
 &nbsp; / &nbsp;
 <a href="#focus">Развитие</a>
 &nbsp; / &nbsp;
-<a href="#statistics">Статистика</a>
+<a href="#contact">Контакты</a>
 </sub>
 
 </div>
@@ -119,7 +119,7 @@ PowerShell-скрипты, утилиты на Python, Windows UI Automation, а
 
 <a id="stack"></a>
 
-<img src="./assets/skills-matrix-ru.svg" width="100%" alt="Умения и инженерный стек: сетевое и системное администрирование, PowerShell, Python, Win32 API, C++20, WASAPI, Windows APO, Rust, Tauri 2, TypeScript, React, SQLite FTS5, FFmpeg и разработка с помощью ИИ">
+<img src="./assets/skills-matrix-ru.svg" width="100%" alt="Умения и инженерный стек: сетевое и системное администрирование, PowerShell, Python, Win32 API, C++20, WASAPI, Windows APO, Rust, Tauri 2, TypeScript, React, SQLite FTS5, FFmpeg, C#, WPF и разработка с помощью ИИ">
 
 <br><br>
 
@@ -138,6 +138,8 @@ PowerShell-скрипты, утилиты на Python, Windows UI Automation, а
 <img src="https://img.shields.io/badge/SQLite-27272a?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 <img src="https://img.shields.io/badge/FFmpeg-121215?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg">
 <img src="https://img.shields.io/badge/CMake-27272a?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
+<img src="https://img.shields.io/badge/C%23-121215?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+<img src="https://img.shields.io/badge/WPF-27272a?style=for-the-badge&logo=dotnet&logoColor=white" alt="WPF">
 
 </div>
 
@@ -147,7 +149,7 @@ PowerShell-скрипты, утилиты на Python, Windows UI Automation, а
 
 ## 03 &nbsp; / &nbsp; Основные проекты
 
-Пять приложений для Windows: работа со звуком, захват видео, системная диагностика, голосовое взаимодействие и автоматизация ввода.
+Пять приложений для Windows: работа со звуком, системная диагностика, захват видео, голосовое взаимодействие и автоматизация ввода.
 
 <br>
 
@@ -350,7 +352,82 @@ NetPulse объединяет сетевую диагностику, аппар�
 <tr>
 <td>
 
-<sub>03 &nbsp; / &nbsp; ИНТЕГРАЦИЯ ИИ И АВТОМАТИЗАЦИЯ WINDOWS</sub>
+<sub>03 &nbsp; / &nbsp; ЗАХВАТ ВИДЕО</sub>
+
+# ToCut
+
+<a href="https://github.com/AvaToch/ToCut"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/ToCut/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
+
+**Мгновенный откат, запись экрана и скриншоты для Windows 11**
+
+<img src="https://img.shields.io/badge/NVIDIA_NVENC-27272a?style=flat-square" alt="NVIDIA NVENC">
+<img src="https://img.shields.io/badge/Instant_Replay-121215?style=flat-square" alt="Instant Replay">
+<img src="https://img.shields.io/badge/WPF_Overlay-27272a?style=flat-square" alt="WPF Overlay">
+
+<br>
+
+Сохраните игровой момент после того, как он произошёл, и просмотрите клип прямо в оверлее.
+
+### Основные возможности
+
+- Кольцевой буфер по умолчанию хранит последние 30 секунд.
+- Запись сессий и скриншоты в формате PNG.
+- Аппаратное кодирование H.264, HEVC и AV1 через NVIDIA NVENC.
+- Захват системного звука и микрофона через WASAPI.
+- Сортировка клипов по приложению, которое дольше всего было активным за время клипа.
+- Плавающий оверлей с галереей и шкалой перемотки.
+- Переназначаемые глобальные горячие клавиши.
+- Портативная сборка с проверкой SHA-256.
+
+### Архитектура
+
+<table>
+<tr>
+<td width="28%"><strong>Интерфейс</strong></td>
+<td>C#, WPF, .NET 10</td>
+</tr>
+<tr>
+<td><strong>Захват</strong></td>
+<td>FFmpeg, NVIDIA NVENC</td>
+</tr>
+<tr>
+<td><strong>Звук</strong></td>
+<td>WASAPI, NAudio</td>
+</tr>
+<tr>
+<td><strong>Windows</strong></td>
+<td>Win32 API, глобальные горячие клавиши, отслеживание активного окна</td>
+</tr>
+<tr>
+<td><strong>Хранение</strong></td>
+<td>Буфер сегментов на диске, отдельные папки приложений</td>
+</tr>
+<tr>
+<td><strong>Сборка</strong></td>
+<td>.NET SDK, скрипт PowerShell, портативный ZIP, SHA-256</td>
+</tr>
+</table>
+
+**Техническая деталь:** Буфер хранит короткие сегменты на диске. При сохранении клипа FFmpeg объединяет их без загрузки всего интервала в оперативную память.
+
+<br>
+
+<img src="https://img.shields.io/badge/C%23-121215?style=for-the-badge" alt="C#">
+<img src="https://img.shields.io/badge/WPF-27272a?style=for-the-badge" alt="WPF">
+<img src="https://img.shields.io/badge/FFmpeg-121215?style=for-the-badge" alt="FFmpeg">
+<img src="https://img.shields.io/badge/NVENC-27272a?style=for-the-badge" alt="NVENC">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%">
+<tr>
+<td>
+
+<sub>04 &nbsp; / &nbsp; ИНТЕГРАЦИЯ ИИ И АВТОМАТИЗАЦИЯ WINDOWS</sub>
 
 # CypherHUD
 
@@ -445,35 +522,67 @@ CypherHUD - голосовой ассистент для Windows, объедин
 <tr>
 <td>
 
-<sub>04 &nbsp; / &nbsp; АВТОМАТИЗАЦИЯ ВВОДА</sub>
+<sub>05 &nbsp; / &nbsp; АВТОМАТИЗАЦИЯ ВВОДА</sub>
 
 # AutoTyper
 
 <a href="https://github.com/AvaToch/AutoTyper"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/AutoTyper/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
 
-**Отправляйте подготовленный текст построчно в выбранное окно Windows.**
+**Построчная автоматизация ввода текста для Windows**
 
-Контроллер Python связывает редактор WebView2 с буфером Win32 и вводом Unicode. При ошибке записи в буфер программа отменяет вставку до отправки Ctrl+V.
-
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Win32_Input-27272a?style=flat-square" alt="Win32 Input">
+<img src="https://img.shields.io/badge/Unicode-121215?style=flat-square" alt="Unicode">
+<img src="https://img.shields.io/badge/WebView2-27272a?style=flat-square" alt="WebView2">
 
 <br>
 
-<table width="100%">
+Подготовьте текст и задайте темп отправки строк в выбранное окно.
+
+### Основные возможности
+
+- Выбор целевого окна и построчная отправка подготовленного текста.
+- Режим Paste использует буфер обмена Win32, а Type вводит символы Unicode по одному.
+- Обратный отсчёт и задержки между строками и символами.
+- Повторы и автоматическое нажатие Enter после строки.
+- Запуск, остановка и прерывание ввода горячими клавишами.
+- Портативный EXE запускается без установки.
+
+### Архитектура
+
+<table>
 <tr>
-<td>
+<td width="28%"><strong>Интерфейс</strong></td>
+<td>WebView2, HTML, CSS, JavaScript</td>
+</tr>
+<tr>
+<td><strong>Приложение</strong></td>
+<td>Python</td>
+</tr>
+<tr>
+<td><strong>Ввод</strong></td>
+<td>Win32 API, клавиатурный ввод Unicode</td>
+</tr>
+<tr>
+<td><strong>Буфер обмена</strong></td>
+<td>Win32 Clipboard</td>
+</tr>
+<tr>
+<td><strong>Хранение</strong></td>
+<td>JSON в <code>%APPDATA%\AutoTyper</code></td>
+</tr>
+<tr>
+<td><strong>Сборка</strong></td>
+<td>Портативный EXE, SHA-256</td>
+</tr>
+</table>
 
-<sub>05 &nbsp; / &nbsp; ЗАХВАТ ВИДЕО</sub>
+**Техническая деталь:** Если запись в буфер обмена не удалась, AutoTyper отменяет вставку до отправки Ctrl+V. Это защищает от случайной вставки старого текста.
 
-# ToCut
+<br>
 
-<a href="https://github.com/AvaToch/ToCut"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/ToCut/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
-
-**Сохраняйте последние секунды игры, записывайте видео и делайте скриншоты в Windows 11.**
-
-ToCut кодирует видео через NVIDIA NVENC и сохраняет клип в папку приложения, которое дольше всего было активным. В оверлее на C# и WPF можно посмотреть запись и найти файл.
+<img src="https://img.shields.io/badge/Python-121215?style=for-the-badge" alt="Python">
+<img src="https://img.shields.io/badge/WebView2-27272a?style=for-the-badge" alt="WebView2">
+<img src="https://img.shields.io/badge/Win32_API-121215?style=for-the-badge" alt="Win32 API">
 
 </td>
 </tr>
@@ -510,29 +619,9 @@ ToCut кодирует видео через NVIDIA NVENC и сохраняет 
 
 <br>
 
-<a id="statistics"></a>
+<a id="contact"></a>
 
-## 05 &nbsp; / &nbsp; Статистика GitHub
-
-<div align="center">
-
-<a href="https://github.com/AvaToch">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AvaToch&show_icons=true&hide_border=false&border_radius=14&bg_color=0d1117&title_color=ffffff&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&ring_color=71717a&include_all_commits=true&rank_icon=github&locale=ru" alt="Статистика GitHub AvaToch">
-</a>
-&nbsp;
-<a href="https://github.com/AvaToch?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvaToch&layout=compact&langs_count=8&hide_progress=true&hide_border=false&border_radius=14&bg_color=0d1117&title_color=ffffff&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&locale=ru" alt="Распределение языков программирования">
-</a>
-
-<br><br>
-
-<sub>Статистика языков отражает содержимое репозиториев, а не уровень владения каждой технологией.</sub>
-
-</div>
-
-<br>
-
-## 06 &nbsp; / &nbsp; Контакты
+## 05 &nbsp; / &nbsp; Контакты
 
 Открыт к техническим обсуждениям на темы Windows, компьютерных сетей, автоматизации, десктопной разработки и практической интеграции ИИ.
 
