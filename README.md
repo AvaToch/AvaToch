@@ -145,7 +145,7 @@ I'm still developing my ability to diagnose and modify complex components indepe
 
 ## 03 &nbsp; / &nbsp; Featured Projects
 
-Four applications that reflect my work in Windows audio, system diagnostics, voice interaction, and input automation.
+Five applications that reflect my work in Windows audio, screen capture, system diagnostics, voice interaction, and input automation.
 
 <br>
 
@@ -452,6 +452,26 @@ Current improvement areas:
 **Send prepared text to a selected Windows window one line at a time.**
 
 A Python controller connects a WebView2 editor to Win32 clipboard and Unicode input. If writing the clipboard fails, the current paste is cancelled before Ctrl+V.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%">
+<tr>
+<td>
+
+<sub>05 &nbsp; / &nbsp; SCREEN CAPTURE</sub>
+
+# ToCut
+
+<a href="https://github.com/AvaToch/ToCut"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/ToCut/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
+
+**Save instant replays, record gameplay and take screenshots on Windows 11.**
+
+ToCut encodes video with NVIDIA NVENC and files each clip under the app that was active the longest. Review the recording and locate the file from a C# and WPF overlay.
 
 </td>
 </tr>

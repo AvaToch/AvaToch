@@ -147,7 +147,7 @@ PowerShell-скрипты, утилиты на Python, Windows UI Automation, а
 
 ## 03 &nbsp; / &nbsp; Основные проекты
 
-Четыре приложения для Windows: работа со звуком, системная диагностика, голосовое взаимодействие и автоматизация ввода.
+Пять приложений для Windows: работа со звуком, захват видео, системная диагностика, голосовое взаимодействие и автоматизация ввода.
 
 <br>
 
@@ -454,6 +454,26 @@ CypherHUD - голосовой ассистент для Windows, объедин
 **Отправляйте подготовленный текст построчно в выбранное окно Windows.**
 
 Контроллер Python связывает редактор WebView2 с буфером Win32 и вводом Unicode. При ошибке записи в буфер программа отменяет вставку до отправки Ctrl+V.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%">
+<tr>
+<td>
+
+<sub>05 &nbsp; / &nbsp; ЗАХВАТ ВИДЕО</sub>
+
+# ToCut
+
+<a href="https://github.com/AvaToch/ToCut"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/ToCut/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
+
+**Сохраняйте последние секунды игры, записывайте видео и делайте скриншоты в Windows 11.**
+
+ToCut кодирует видео через NVIDIA NVENC и сохраняет клип в папку приложения, которое дольше всего было активным. В оверлее на C# и WPF можно посмотреть запись и найти файл.
 
 </td>
 </tr>
