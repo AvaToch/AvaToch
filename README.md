@@ -147,7 +147,7 @@ I'm still developing my ability to diagnose and modify complex components indepe
 
 ## 03 &nbsp; / &nbsp; Featured Projects
 
-Five applications that reflect my work in Windows audio, system diagnostics, screen capture, voice interaction, and input automation.
+Six Windows applications for audio mixing and routing, diagnostics, screen capture, voice control and input automation.
 
 <br>
 
@@ -350,7 +350,83 @@ Current improvement areas:
 <tr>
 <td>
 
-<sub>03 &nbsp; / &nbsp; SCREEN CAPTURE</sub>
+<sub>03 &nbsp; / &nbsp; AUDIO ROUTING</sub>
+
+# AvaCast
+
+<a href="https://github.com/AvaToch/AvaCast"><img src="https://img.shields.io/badge/Repository-27272a?style=for-the-badge&labelColor=09090b" alt="Repository"></a> <a href="https://github.com/AvaToch/AvaCast/releases"><img src="https://img.shields.io/badge/Releases-18181b?style=for-the-badge&labelColor=09090b" alt="Releases"></a>
+
+**System Audio to Microphone for Windows 11**
+
+<img src="https://img.shields.io/badge/Audio_Routing-121215?style=flat-square" alt="Audio Routing">
+<img src="https://img.shields.io/badge/Process_Loopback-27272a?style=flat-square" alt="Process Loopback">
+<img src="https://img.shields.io/badge/48_kHz-121215?style=flat-square" alt="48 kHz">
+
+<br>
+
+Send music or game audio to your call while keeping the voice chat out of the mix.
+
+### Key capabilities
+
+- Share continuously, press a hotkey to toggle, or hold it while speaking.
+- Exclude Discord, Telegram or a browser by executable name, including child processes.
+- Adjust the shared audio level and mute the processed mix from the tray.
+- Place the animated status capsule in six positions. It requests capture exclusion from Windows.
+- Choose one of five themes or follow the Windows accent.
+- Keep the same microphone selected in your games and calls. No virtual cable is required.
+
+### Architecture
+
+<table>
+<tr>
+<td width="28%"><strong>Interface</strong></td>
+<td>C#, WPF, .NET 10, global hotkeys and a custom tray menu</td>
+</tr>
+<tr>
+<td><strong>Capture</strong></td>
+<td>WASAPI Loopback and a native C++20 bridge</td>
+</tr>
+<tr>
+<td><strong>Exclusions</strong></td>
+<td>Process Loopback, process trees and permitted audio sessions</td>
+</tr>
+<tr>
+<td><strong>Mixing</strong></td>
+<td>48 kHz stereo ring buffer and a user-mode Windows APO</td>
+</tr>
+<tr>
+<td><strong>Overlay</strong></td>
+<td>Win32, WDA_EXCLUDEFROMCAPTURE and WPF animation</td>
+</tr>
+<tr>
+<td><strong>Delivery</strong></td>
+<td>Portable x64 ZIP, APO setup helper and SHA-256 checksum</td>
+</tr>
+</table>
+
+**Audio routing**
+
+Connecting the APO requires administrator approval and restarts Windows Audio. If process filtering is unavailable, the tray warns that ordinary loopback can include voice chat again.
+
+<br>
+
+<img src="https://img.shields.io/badge/C%23-121215?style=for-the-badge" alt="C#">
+<img src="https://img.shields.io/badge/WPF-27272a?style=for-the-badge" alt="WPF">
+<img src="https://img.shields.io/badge/C%2B%2B20-121215?style=for-the-badge" alt="C++20">
+<img src="https://img.shields.io/badge/WASAPI-27272a?style=for-the-badge" alt="WASAPI">
+<img src="https://img.shields.io/badge/Windows_APO-121215?style=for-the-badge" alt="Windows APO">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%">
+<tr>
+<td>
+
+<sub>04 &nbsp; / &nbsp; SCREEN CAPTURE</sub>
 
 # ToCut
 
@@ -425,7 +501,7 @@ Save a play after it happens, then review the clip without leaving the overlay.
 <tr>
 <td>
 
-<sub>04 &nbsp; / &nbsp; AI INTEGRATION & DESKTOP AUTOMATION</sub>
+<sub>05 &nbsp; / &nbsp; AI INTEGRATION & DESKTOP AUTOMATION</sub>
 
 # CypherHUD
 
@@ -520,7 +596,7 @@ Current improvement areas:
 <tr>
 <td>
 
-<sub>05 &nbsp; / &nbsp; INPUT AUTOMATION</sub>
+<sub>06 &nbsp; / &nbsp; INPUT AUTOMATION</sub>
 
 # AutoTyper
 

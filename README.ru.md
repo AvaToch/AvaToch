@@ -149,7 +149,7 @@ PowerShell-скрипты, утилиты на Python, Windows UI Automation, а
 
 ## 03 &nbsp; / &nbsp; Основные проекты
 
-Пять приложений для Windows: работа со звуком, системная диагностика, захват видео, голосовое взаимодействие и автоматизация ввода.
+Шесть приложений для Windows охватывают микширование и маршрутизацию звука, диагностику, захват видео, голосовое управление и автоматизацию ввода.
 
 <br>
 
@@ -352,7 +352,83 @@ NetPulse объединяет сетевую диагностику, аппар�
 <tr>
 <td>
 
-<sub>03 &nbsp; / &nbsp; ЗАХВАТ ВИДЕО</sub>
+<sub>03 &nbsp; / &nbsp; МАРШРУТИЗАЦИЯ ЗВУКА</sub>
+
+# AvaCast
+
+<a href="https://github.com/AvaToch/AvaCast"><img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-27272a?style=for-the-badge&labelColor=09090b" alt="Проект"></a> <a href="https://github.com/AvaToch/AvaCast/releases"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-18181b?style=for-the-badge&labelColor=09090b" alt="Релизы"></a>
+
+**Системный звук в микрофон в Windows 11**
+
+<img src="https://img.shields.io/badge/Audio_Routing-121215?style=flat-square" alt="Audio Routing">
+<img src="https://img.shields.io/badge/Process_Loopback-27272a?style=flat-square" alt="Process Loopback">
+<img src="https://img.shields.io/badge/48_kHz-121215?style=flat-square" alt="48 kHz">
+
+<br>
+
+Добавьте в звонок музыку или звук игры и исключите из микса голоса собеседников.
+
+### Основные возможности
+
+- Передавайте звук постоянно, по нажатию или при удержании клавиши.
+- Исключайте Discord, Telegram или браузер по имени файла вместе с дочерними процессами.
+- Регулируйте громкость системного звука и отключайте обработанный микс через трей.
+- Выберите одну из шести позиций анимированной капсулы. Приложение запрашивает у Windows защиту от захвата экрана.
+- Выберите одну из пяти тем или используйте цветовой акцент Windows.
+- Оставьте привычный микрофон в играх и звонках. Виртуальный кабель не требуется.
+
+### Архитектура
+
+<table>
+<tr>
+<td width="28%"><strong>Интерфейс</strong></td>
+<td>C#, WPF, .NET 10, глобальные горячие клавиши и меню в трее</td>
+</tr>
+<tr>
+<td><strong>Захват</strong></td>
+<td>WASAPI Loopback и нативный мост на C++20</td>
+</tr>
+<tr>
+<td><strong>Исключения</strong></td>
+<td>Process Loopback, деревья процессов и разрешённые аудиосеансы</td>
+</tr>
+<tr>
+<td><strong>Микширование</strong></td>
+<td>Кольцевой стереобуфер 48 кГц и Windows APO в пользовательском режиме</td>
+</tr>
+<tr>
+<td><strong>Оверлей</strong></td>
+<td>Win32, WDA_EXCLUDEFROMCAPTURE и анимации WPF</td>
+</tr>
+<tr>
+<td><strong>Поставка</strong></td>
+<td>Портативный ZIP для x64, помощник подключения APO и контрольная сумма SHA-256</td>
+</tr>
+</table>
+
+**Маршрутизация звука**
+
+Подключение APO требует прав администратора и перезапуска Windows Audio. Если фильтрация недоступна, в трее появится предупреждение. При обычном захвате голосовой чат может снова попасть в микс.
+
+<br>
+
+<img src="https://img.shields.io/badge/C%23-121215?style=for-the-badge" alt="C#">
+<img src="https://img.shields.io/badge/WPF-27272a?style=for-the-badge" alt="WPF">
+<img src="https://img.shields.io/badge/C%2B%2B20-121215?style=for-the-badge" alt="C++20">
+<img src="https://img.shields.io/badge/WASAPI-27272a?style=for-the-badge" alt="WASAPI">
+<img src="https://img.shields.io/badge/Windows_APO-121215?style=for-the-badge" alt="Windows APO">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%">
+<tr>
+<td>
+
+<sub>04 &nbsp; / &nbsp; ЗАХВАТ ВИДЕО</sub>
 
 # ToCut
 
@@ -427,7 +503,7 @@ NetPulse объединяет сетевую диагностику, аппар�
 <tr>
 <td>
 
-<sub>04 &nbsp; / &nbsp; ИНТЕГРАЦИЯ ИИ И АВТОМАТИЗАЦИЯ WINDOWS</sub>
+<sub>05 &nbsp; / &nbsp; ИНТЕГРАЦИЯ ИИ И АВТОМАТИЗАЦИЯ WINDOWS</sub>
 
 # CypherHUD
 
@@ -522,7 +598,7 @@ CypherHUD - голосовой ассистент для Windows, объедин
 <tr>
 <td>
 
-<sub>05 &nbsp; / &nbsp; АВТОМАТИЗАЦИЯ ВВОДА</sub>
+<sub>06 &nbsp; / &nbsp; АВТОМАТИЗАЦИЯ ВВОДА</sub>
 
 # AutoTyper
 
